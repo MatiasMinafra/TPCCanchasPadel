@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leonel\\OneDrive\\Documentos\\Programacion\\TPCCanchasPadel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76BA0D97-F609-495D-9EFF-B5692F51534A}|Dominio\\Dominio.csproj|c:\\users\\leonel\\onedrive\\documentos\\programacion\\tpccanchaspadel\\dominio\\promocion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76BA0D97-F609-495D-9EFF-B5692F51534A}|Dominio\\Dominio.csproj|solutionrelative:dominio\\promocion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BA0D97-F609-495D-9EFF-B5692F51534A}|Dominio\\Dominio.csproj|c:\\users\\leonel\\onedrive\\documentos\\programacion\\tpccanchaspadel\\dominio\\cancha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76BA0D97-F609-495D-9EFF-B5692F51534A}|Dominio\\Dominio.csproj|solutionrelative:dominio\\cancha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Promocion.cs",
+              "DocumentMoniker": "C:\\Users\\Leonel\\OneDrive\\Documentos\\Programacion\\TPCCanchasPadel\\Dominio\\Promocion.cs",
+              "RelativeDocumentMoniker": "Dominio\\Promocion.cs",
+              "ToolTip": "C:\\Users\\Leonel\\OneDrive\\Documentos\\Programacion\\TPCCanchasPadel\\Dominio\\Promocion.cs",
+              "RelativeToolTip": "Dominio\\Promocion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:22:18.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cancha.cs",
+              "DocumentMoniker": "C:\\Users\\Leonel\\OneDrive\\Documentos\\Programacion\\TPCCanchasPadel\\Dominio\\Cancha.cs",
+              "RelativeDocumentMoniker": "Dominio\\Cancha.cs",
+              "ToolTip": "C:\\Users\\Leonel\\OneDrive\\Documentos\\Programacion\\TPCCanchasPadel\\Dominio\\Cancha.cs",
+              "RelativeToolTip": "Dominio\\Cancha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:20:25.894Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

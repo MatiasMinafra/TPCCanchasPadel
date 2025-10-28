@@ -82,3 +82,6 @@ C:\Users\Matias PC\Desktop\PromoWeb\TPWebProgramacion3\bin\Negocio.dll
 C:\Users\Matias PC\Desktop\PromoWeb\TPWebProgramacion3\bin\ConexionBD.pdb
 C:\Users\Matias PC\Desktop\PromoWeb\TPWebProgramacion3\bin\Dominio.pdb
 C:\Users\Matias PC\Desktop\PromoWeb\TPWebProgramacion3\bin\Negocio.pdb
+C:\Users\Leonel\OneDrive\Documentos\Programacion\TPCCanchasPadel\obj\Debug\TPWebProgramacion3.dll
+C:\Users\Leonel\OneDrive\Documentos\Programacion\TPCCanchasPadel\obj\Debug\WebForms_Basic.xml
+C:\Users\Leonel\OneDrive\Documentos\Programacion\TPCCanchasPadel\obj\Debug\TPWebProgramacion3.pdb
